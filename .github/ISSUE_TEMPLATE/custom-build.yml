@@ -1,0 +1,60 @@
+name: Custom setup or feature request
+description: Request paid setup help, a custom theme, or a small feature
+title: "[Custom request]: "
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for your interest. Describe the result you want below. Do not include passwords, Steam API keys, payment information, or other private data. A scope and price will be agreed before any paid work begins.
+
+  - type: dropdown
+    id: request-type
+    attributes:
+      label: What do you need?
+      options:
+        - Installation or setup help
+        - Custom colors or theme
+        - Layout customization
+        - New feature
+        - Bug fix for my setup
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Desired outcome
+      description: Explain what you want the app to do or look like.
+      placeholder: I would like...
+    validations:
+      required: true
+
+  - type: dropdown
+    id: budget
+    attributes:
+      label: Approximate budget
+      description: This is only a starting point; no payment is due when submitting.
+      options:
+        - "$5–$15"
+        - "$16–$35"
+        - "$36–$75"
+        - "$76+"
+        - "I need a quote"
+    validations:
+      required: true
+
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      placeholder: Windows 11
+
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Safety check
+      options:
+        - label: I have not included passwords, API keys, payment details, or other secrets.
+          required: true
