@@ -1,94 +1,69 @@
-# Steam-Achievement-Showcase
-Showcase for Steam Achievements and Completions
-# 🎮 Steam Achievement Showcase
+# Steam Achievement Showcase
 
-A sleek desktop widget that displays your Steam profile, achievements, and completion stats in real-time.
+A lightweight Windows desktop widget for Steam achievement hunters. It keeps your achievement total and perfect-game count visible while you play, with animation and sound when the numbers go up.
 
----
+[![Download latest release](https://img.shields.io/badge/Download-Windows%20installer-1f6feb?style=for-the-badge&logo=windows)](https://github.com/tmanruns/Steam-Achievement-Showcase/releases/latest)
 
-## ✨ Features
+## What it does
 
-* 🧑 Steam profile display (avatar, username, current game)
-* 🏆 Total achievements counter
-* 💎 Completed games tracker
-* 🎨 Customizable widget color
-* 🔊 Sound + animation when achievements increase
-* ⚡ Smart refresh (15s while playing, 60s idle)
-* 📌 Always-on-top floating widget
-* 🖱 Draggable anywhere on screen
+- Displays your Steam avatar, username, and current game
+- Tracks total achievements and completed games
+- Refreshes every 15 seconds while gaming and every 60 seconds while idle
+- Plays a sound and animation when your achievement count increases
+- Supports custom widget colors and saved positioning
+- Stays on top without getting in the way
 
----
+## Install
 
-## 🚀 Installation
+1. Open the [latest release](https://github.com/tmanruns/Steam-Achievement-Showcase/releases/latest).
+2. Download `Steam.Achievement.Showcase.Setup.1.0.0.exe`.
+3. Run the installer.
+4. Enter your SteamID64 and Steam Web API key during first-time setup.
 
-### Download Release
+The current release is for Windows.
 
-1. Go to the **Releases** page
-2. Download the latest `.exe`
-3. Run the installer
+## First-time setup
 
----
+### SteamID64
 
-## 🔧 First-Time Setup
+Use [steamid.io](https://steamid.io/) to look up your SteamID64.
 
-When you launch the app, you'll be prompted for:
+### Steam Web API key
 
-### 🆔 Steam ID
+Create a free key at [steamcommunity.com/dev/apikey](https://steamcommunity.com/dev/apikey).
 
-Find it here:
-👉 https://steamid.io
+Your Steam profile and game details must be public for the widget to retrieve achievement data. Treat your API key like a password: do not post it in an issue, screenshot, or chat message.
 
-### 🔑 Steam API Key
+## Custom setup and feature work
 
-Get it here:
-👉 https://steamcommunity.com/dev/apikey
+Want a custom color/theme, layout adjustment, installation help, or a new feature? [Submit a custom-build request](https://github.com/tmanruns/Steam-Achievement-Showcase/issues/new?template=custom-build.yml).
 
----
+Small requests are welcome. You will receive a scope and price before any paid work begins. Never include passwords, Steam API keys, payment information, or other secrets in a public GitHub issue.
 
-## 🎨 Customization
+## Troubleshooting
 
-* Click the ⚙️ gear icon
-* Choose your preferred color
-* Changes are saved automatically
+If the widget shows no data:
 
----
+1. Confirm the SteamID64 is correct.
+2. Confirm the Steam profile and game details are public.
+3. Confirm the API key is valid.
+4. Restart the widget after changing Steam privacy settings.
 
-## 🛠 Tech Stack
+For reproducible bugs, open a GitHub issue and include the Windows version, app version, expected behavior, and actual behavior. Remove all keys and personal information first.
 
-* Electron
-* Node.js
-* Axios
-* Cheerio
+## Technology
 
----
+Electron, Node.js, Axios, and Cheerio.
 
-## ⚠️ Notes
+## Roadmap
 
-* Your Steam profile must be **public**
-* Achievement data is pulled from Steam and may not be instant
-* Windows icon requires a valid `.ico` file (256x256)
+- Monthly achievement summaries
+- Friends leaderboard
+- Expanded achievement notifications
+- More themes and layout options
 
----
+## License
 
-## 📜 License
+MIT License. See [LICENSE](LICENSE).
 
-This project is licensed under the MIT License — see the LICENSE file for details.
-
----
-
-## 💡 Future Ideas
-
-* Monthly achievement tracking
-* Friend leaderboard
-* Achievement notifications
-* System tray integration
-
----
-
-## 🙌 Credits
-
-Built by tmanruns
-
----
-
-Enjoy showing off your achievements 🎉
+Built by [tmanruns](https://github.com/tmanruns).
